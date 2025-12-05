@@ -1,0 +1,525 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		414E3F0F2EE1CFF3004A1D05 /* ClosetGoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F0E2EE1CFF3004A1D05 /* ClosetGoApp.swift */; };
+		414E3F132EE1CFF6004A1D05 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 414E3F122EE1CFF6004A1D05 /* Assets.xcassets */; };
+		414E3F172EE1CFF6004A1D05 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 414E3F162EE1CFF6004A1D05 /* Preview Assets.xcassets */; };
+		414E3F202EE1D09C004A1D05 /* ColorTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F1F2EE1D09C004A1D05 /* ColorTheme.swift */; };
+		414E3F252EE1D0A5004A1D05 /* ClothingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F212EE1D0A4004A1D05 /* ClothingItem.swift */; };
+		414E3F262EE1D0A5004A1D05 /* OutfitRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F222EE1D0A5004A1D05 /* OutfitRecord.swift */; };
+		414E3F272EE1D0A5004A1D05 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F232EE1D0A5004A1D05 /* Category.swift */; };
+		414E3F282EE1D0A5004A1D05 /* Outfit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F242EE1D0A5004A1D05 /* Outfit.swift */; };
+		414E3F2A2EE1D0AD004A1D05 /* MockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F292EE1D0AC004A1D05 /* MockDataService.swift */; };
+		414E3F2E2EE1D0B8004A1D05 /* WardrobeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F2B2EE1D0B7004A1D05 /* WardrobeViewModel.swift */; };
+		414E3F2F2EE1D0B8004A1D05 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F2C2EE1D0B7004A1D05 /* CalendarViewModel.swift */; };
+		414E3F302EE1D0B8004A1D05 /* OutfitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F2D2EE1D0B7004A1D05 /* OutfitViewModel.swift */; };
+		414E3F5B2EE1D659004A1D05 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F572EE1D659004A1D05 /* DayCell.swift */; };
+		414E3F5C2EE1D659004A1D05 /* CategoryFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F582EE1D659004A1D05 /* CategoryFilterView.swift */; };
+		414E3F5D2EE1D659004A1D05 /* ClothingItemCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F592EE1D659004A1D05 /* ClothingItemCard.swift */; };
+		414E3F5E2EE1D659004A1D05 /* OutfitCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F5A2EE1D659004A1D05 /* OutfitCard.swift */; };
+		414E3F622EE1D674004A1D05 /* AddEditOutfitRecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F5F2EE1D674004A1D05 /* AddEditOutfitRecordView.swift */; };
+		414E3F632EE1D674004A1D05 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F602EE1D674004A1D05 /* CalendarView.swift */; };
+		414E3F642EE1D674004A1D05 /* CalendarGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F612EE1D674004A1D05 /* CalendarGrid.swift */; };
+		414E3F662EE1D67A004A1D05 /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F652EE1D67A004A1D05 /* DayDetailView.swift */; };
+		414E3F6A2EE1D69A004A1D05 /* OutfitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F672EE1D69A004A1D05 /* OutfitView.swift */; };
+		414E3F6B2EE1D69A004A1D05 /* AddEditOutfitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F682EE1D69A004A1D05 /* AddEditOutfitView.swift */; };
+		414E3F6C2EE1D69A004A1D05 /* OutfitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F692EE1D69A004A1D05 /* OutfitDetailView.swift */; };
+		414E3F6E2EE1D6AF004A1D05 /* TabbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F6D2EE1D6AF004A1D05 /* TabbarView.swift */; };
+		414E3F722EE1D6D0004A1D05 /* WardrobeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F6F2EE1D6CF004A1D05 /* WardrobeView.swift */; };
+		414E3F732EE1D6D0004A1D05 /* AddEditClothingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F702EE1D6D0004A1D05 /* AddEditClothingView.swift */; };
+		414E3F742EE1D6D0004A1D05 /* ClothingDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F712EE1D6D0004A1D05 /* ClothingDetailView.swift */; };
+		414E3F762EE1D6E4004A1D05 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F752EE1D6E4004A1D05 /* SettingsView.swift */; };
+		414E3F782EE1DBB4004A1D05 /* CategoryIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E3F772EE1DBB3004A1D05 /* CategoryIconView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		414E3F0B2EE1CFF3004A1D05 /* ClosetGo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClosetGo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		414E3F0E2EE1CFF3004A1D05 /* ClosetGoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClosetGoApp.swift; sourceTree = "<group>"; };
+		414E3F122EE1CFF6004A1D05 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		414E3F142EE1CFF6004A1D05 /* ClosetGo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ClosetGo.entitlements; sourceTree = "<group>"; };
+		414E3F162EE1CFF6004A1D05 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		414E3F1F2EE1D09C004A1D05 /* ColorTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ColorTheme.swift; sourceTree = "<group>"; };
+		414E3F212EE1D0A4004A1D05 /* ClothingItem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ClothingItem.swift; sourceTree = "<group>"; };
+		414E3F222EE1D0A5004A1D05 /* OutfitRecord.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitRecord.swift; sourceTree = "<group>"; };
+		414E3F232EE1D0A5004A1D05 /* Category.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		414E3F242EE1D0A5004A1D05 /* Outfit.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Outfit.swift; sourceTree = "<group>"; };
+		414E3F292EE1D0AC004A1D05 /* MockDataService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockDataService.swift; sourceTree = "<group>"; };
+		414E3F2B2EE1D0B7004A1D05 /* WardrobeViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WardrobeViewModel.swift; sourceTree = "<group>"; };
+		414E3F2C2EE1D0B7004A1D05 /* CalendarViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		414E3F2D2EE1D0B7004A1D05 /* OutfitViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitViewModel.swift; sourceTree = "<group>"; };
+		414E3F572EE1D659004A1D05 /* DayCell.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DayCell.swift; sourceTree = "<group>"; };
+		414E3F582EE1D659004A1D05 /* CategoryFilterView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CategoryFilterView.swift; sourceTree = "<group>"; };
+		414E3F592EE1D659004A1D05 /* ClothingItemCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ClothingItemCard.swift; sourceTree = "<group>"; };
+		414E3F5A2EE1D659004A1D05 /* OutfitCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitCard.swift; sourceTree = "<group>"; };
+		414E3F5F2EE1D674004A1D05 /* AddEditOutfitRecordView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddEditOutfitRecordView.swift; sourceTree = "<group>"; };
+		414E3F602EE1D674004A1D05 /* CalendarView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		414E3F612EE1D674004A1D05 /* CalendarGrid.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalendarGrid.swift; sourceTree = "<group>"; };
+		414E3F652EE1D67A004A1D05 /* DayDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DayDetailView.swift; sourceTree = "<group>"; };
+		414E3F672EE1D69A004A1D05 /* OutfitView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitView.swift; sourceTree = "<group>"; };
+		414E3F682EE1D69A004A1D05 /* AddEditOutfitView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddEditOutfitView.swift; sourceTree = "<group>"; };
+		414E3F692EE1D69A004A1D05 /* OutfitDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OutfitDetailView.swift; sourceTree = "<group>"; };
+		414E3F6D2EE1D6AF004A1D05 /* TabbarView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TabbarView.swift; sourceTree = "<group>"; };
+		414E3F6F2EE1D6CF004A1D05 /* WardrobeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WardrobeView.swift; sourceTree = "<group>"; };
+		414E3F702EE1D6D0004A1D05 /* AddEditClothingView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddEditClothingView.swift; sourceTree = "<group>"; };
+		414E3F712EE1D6D0004A1D05 /* ClothingDetailView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ClothingDetailView.swift; sourceTree = "<group>"; };
+		414E3F752EE1D6E4004A1D05 /* SettingsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		414E3F772EE1DBB3004A1D05 /* CategoryIconView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CategoryIconView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		414E3F082EE1CFF3004A1D05 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		414E3F022EE1CFF3004A1D05 = {
+			isa = PBXGroup;
+			children = (
+				414E3F0D2EE1CFF3004A1D05 /* ClosetGo */,
+				414E3F0C2EE1CFF3004A1D05 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		414E3F0C2EE1CFF3004A1D05 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F0B2EE1CFF3004A1D05 /* ClosetGo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		414E3F0D2EE1CFF3004A1D05 /* ClosetGo */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F542EE1D39D004A1D05 /* Setting */,
+				414E3F4B2EE1D1B4004A1D05 /* Component */,
+				414E3F362EE1D150004A1D05 /* Model */,
+				414E3F352EE1D12C004A1D05 /* Outfit */,
+				414E3F342EE1D121004A1D05 /* Calendar */,
+				414E3F332EE1D0FD004A1D05 /* Wardrobe */,
+				414E3F322EE1D0EE004A1D05 /* Theme */,
+				414E3F312EE1D0DC004A1D05 /* Service */,
+				414E3F6D2EE1D6AF004A1D05 /* TabbarView.swift */,
+				414E3F0E2EE1CFF3004A1D05 /* ClosetGoApp.swift */,
+				414E3F122EE1CFF6004A1D05 /* Assets.xcassets */,
+				414E3F142EE1CFF6004A1D05 /* ClosetGo.entitlements */,
+				414E3F152EE1CFF6004A1D05 /* Preview Content */,
+			);
+			path = ClosetGo;
+			sourceTree = "<group>";
+		};
+		414E3F152EE1CFF6004A1D05 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F162EE1CFF6004A1D05 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		414E3F312EE1D0DC004A1D05 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F292EE1D0AC004A1D05 /* MockDataService.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		414E3F322EE1D0EE004A1D05 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F1F2EE1D09C004A1D05 /* ColorTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		414E3F332EE1D0FD004A1D05 /* Wardrobe */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F702EE1D6D0004A1D05 /* AddEditClothingView.swift */,
+				414E3F712EE1D6D0004A1D05 /* ClothingDetailView.swift */,
+				414E3F6F2EE1D6CF004A1D05 /* WardrobeView.swift */,
+				414E3F2B2EE1D0B7004A1D05 /* WardrobeViewModel.swift */,
+			);
+			path = Wardrobe;
+			sourceTree = "<group>";
+		};
+		414E3F342EE1D121004A1D05 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F652EE1D67A004A1D05 /* DayDetailView.swift */,
+				414E3F612EE1D674004A1D05 /* CalendarGrid.swift */,
+				414E3F5F2EE1D674004A1D05 /* AddEditOutfitRecordView.swift */,
+				414E3F602EE1D674004A1D05 /* CalendarView.swift */,
+				414E3F2C2EE1D0B7004A1D05 /* CalendarViewModel.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		414E3F352EE1D12C004A1D05 /* Outfit */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F682EE1D69A004A1D05 /* AddEditOutfitView.swift */,
+				414E3F692EE1D69A004A1D05 /* OutfitDetailView.swift */,
+				414E3F672EE1D69A004A1D05 /* OutfitView.swift */,
+				414E3F2D2EE1D0B7004A1D05 /* OutfitViewModel.swift */,
+			);
+			path = Outfit;
+			sourceTree = "<group>";
+		};
+		414E3F362EE1D150004A1D05 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F232EE1D0A5004A1D05 /* Category.swift */,
+				414E3F212EE1D0A4004A1D05 /* ClothingItem.swift */,
+				414E3F242EE1D0A5004A1D05 /* Outfit.swift */,
+				414E3F222EE1D0A5004A1D05 /* OutfitRecord.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		414E3F4B2EE1D1B4004A1D05 /* Component */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F772EE1DBB3004A1D05 /* CategoryIconView.swift */,
+				414E3F582EE1D659004A1D05 /* CategoryFilterView.swift */,
+				414E3F592EE1D659004A1D05 /* ClothingItemCard.swift */,
+				414E3F572EE1D659004A1D05 /* DayCell.swift */,
+				414E3F5A2EE1D659004A1D05 /* OutfitCard.swift */,
+			);
+			path = Component;
+			sourceTree = "<group>";
+		};
+		414E3F542EE1D39D004A1D05 /* Setting */ = {
+			isa = PBXGroup;
+			children = (
+				414E3F752EE1D6E4004A1D05 /* SettingsView.swift */,
+			);
+			path = Setting;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		414E3F0A2EE1CFF3004A1D05 /* ClosetGo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 414E3F1A2EE1CFF6004A1D05 /* Build configuration list for PBXNativeTarget "ClosetGo" */;
+			buildPhases = (
+				414E3F072EE1CFF3004A1D05 /* Sources */,
+				414E3F082EE1CFF3004A1D05 /* Frameworks */,
+				414E3F092EE1CFF3004A1D05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClosetGo;
+			productName = ClosetGo;
+			productReference = 414E3F0B2EE1CFF3004A1D05 /* ClosetGo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		414E3F032EE1CFF3004A1D05 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1400;
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					414E3F0A2EE1CFF3004A1D05 = {
+						CreatedOnToolsVersion = 14.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 414E3F062EE1CFF3004A1D05 /* Build configuration list for PBXProject "ClosetGo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 414E3F022EE1CFF3004A1D05;
+			productRefGroup = 414E3F0C2EE1CFF3004A1D05 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				414E3F0A2EE1CFF3004A1D05 /* ClosetGo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		414E3F092EE1CFF3004A1D05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				414E3F172EE1CFF6004A1D05 /* Preview Assets.xcassets in Resources */,
+				414E3F132EE1CFF6004A1D05 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		414E3F072EE1CFF3004A1D05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				414E3F6E2EE1D6AF004A1D05 /* TabbarView.swift in Sources */,
+				414E3F722EE1D6D0004A1D05 /* WardrobeView.swift in Sources */,
+				414E3F252EE1D0A5004A1D05 /* ClothingItem.swift in Sources */,
+				414E3F642EE1D674004A1D05 /* CalendarGrid.swift in Sources */,
+				414E3F2E2EE1D0B8004A1D05 /* WardrobeViewModel.swift in Sources */,
+				414E3F742EE1D6D0004A1D05 /* ClothingDetailView.swift in Sources */,
+				414E3F732EE1D6D0004A1D05 /* AddEditClothingView.swift in Sources */,
+				414E3F6C2EE1D69A004A1D05 /* OutfitDetailView.swift in Sources */,
+				414E3F202EE1D09C004A1D05 /* ColorTheme.swift in Sources */,
+				414E3F662EE1D67A004A1D05 /* DayDetailView.swift in Sources */,
+				414E3F6B2EE1D69A004A1D05 /* AddEditOutfitView.swift in Sources */,
+				414E3F622EE1D674004A1D05 /* AddEditOutfitRecordView.swift in Sources */,
+				414E3F2F2EE1D0B8004A1D05 /* CalendarViewModel.swift in Sources */,
+				414E3F6A2EE1D69A004A1D05 /* OutfitView.swift in Sources */,
+				414E3F262EE1D0A5004A1D05 /* OutfitRecord.swift in Sources */,
+				414E3F5C2EE1D659004A1D05 /* CategoryFilterView.swift in Sources */,
+				414E3F0F2EE1CFF3004A1D05 /* ClosetGoApp.swift in Sources */,
+				414E3F2A2EE1D0AD004A1D05 /* MockDataService.swift in Sources */,
+				414E3F5B2EE1D659004A1D05 /* DayCell.swift in Sources */,
+				414E3F272EE1D0A5004A1D05 /* Category.swift in Sources */,
+				414E3F782EE1DBB4004A1D05 /* CategoryIconView.swift in Sources */,
+				414E3F632EE1D674004A1D05 /* CalendarView.swift in Sources */,
+				414E3F762EE1D6E4004A1D05 /* SettingsView.swift in Sources */,
+				414E3F5D2EE1D659004A1D05 /* ClothingItemCard.swift in Sources */,
+				414E3F282EE1D0A5004A1D05 /* Outfit.swift in Sources */,
+				414E3F302EE1D0B8004A1D05 /* OutfitViewModel.swift in Sources */,
+				414E3F5E2EE1D659004A1D05 /* OutfitCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		414E3F182EE1CFF6004A1D05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		414E3F192EE1CFF6004A1D05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		414E3F1B2EE1CFF6004A1D05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClosetGo/ClosetGo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClosetGo/Preview Content\"";
+				DEVELOPMENT_TEAM = Y87WJQ2GEU;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m4studio.ClosetGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		414E3F1C2EE1CFF6004A1D05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ClosetGo/ClosetGo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClosetGo/Preview Content\"";
+				DEVELOPMENT_TEAM = Y87WJQ2GEU;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m4studio.ClosetGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		414E3F062EE1CFF3004A1D05 /* Build configuration list for PBXProject "ClosetGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				414E3F182EE1CFF6004A1D05 /* Debug */,
+				414E3F192EE1CFF6004A1D05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		414E3F1A2EE1CFF6004A1D05 /* Build configuration list for PBXNativeTarget "ClosetGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				414E3F1B2EE1CFF6004A1D05 /* Debug */,
+				414E3F1C2EE1CFF6004A1D05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 414E3F032EE1CFF3004A1D05 /* Project object */;
+}

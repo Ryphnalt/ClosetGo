@@ -1,0 +1,61 @@
+//
+//  ColorTheme.swift
+//  Closet
+//
+//  Created by Mars Lee on 2024/6/17.
+//
+
+import SwiftUI
+
+struct ColorTheme {
+    // Primary Colors - Elegant Purple
+    static let primary = Color(hex: "8B7AB8")
+    static let primaryLight = Color(hex: "A594C8")
+    static let primaryDark = Color(hex: "6B5B95")
+    
+    // Background Colors
+    static let background = Color(hex: "F8F7FA")
+    static let cardBackground = Color.white
+    
+    // Text Colors
+    static let textPrimary = Color.primary
+    static let textSecondary = Color.secondary
+    
+    // Accent Colors
+    static let accent = Color(hex: "8B7AB8")
+    static let success = Color.green
+    static let warning = Color.orange
+    static let error = Color.red
+    
+    // UI Element Colors
+    static let border = Color.gray.opacity(0.3)
+    static let shadow = Color.black.opacity(0.1)
+}
+
+// Extension to support hex color codes
+extension Color {
+    init(hex: String) {
+        let hex = hex.trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
+        var int: UInt64 = 0
+        Scanner(string: hex).scanHexInt64(&int)
+        let a, r, g, b: UInt64
+        switch hex.count {
+        case 3: // RGB (12-bit)
+            (a, r, g, b) = (255, (int >> 8) * 17, (int >> 4 & 0xF) * 17, (int & 0xF) * 17)
+        case 6: // RGB (24-bit)
+            (a, r, g, b) = (255, int >> 16, int >> 8 & 0xFF, int & 0xFF)
+        case 8: // ARGB (32-bit)
+            (a, r, g, b) = (int >> 24, int >> 16 & 0xFF, int >> 8 & 0xFF, int & 0xFF)
+        default:
+            (a, r, g, b) = (1, 1, 1, 0)
+        }
+
+        self.init(
+            .sRGB,
+            red: Double(r) / 255,
+            green: Double(g) / 255,
+            blue:  Double(b) / 255,
+            opacity: Double(a) / 255
+        )
+    }
+}
